@@ -24,7 +24,7 @@ sap.ui.define([
             if (link.download !== undefined) {
                 var url = URL.createObjectURL(blob);
                 link.setAttribute("href", url);
-                link.setAttribute("download", "XOHEA_Template.csv");
+                link.setAttribute("download", "XOHEA_P_Template.csv");
                 link.style.visibility = "hidden";
                 document.body.appendChild(link);
                 link.click();

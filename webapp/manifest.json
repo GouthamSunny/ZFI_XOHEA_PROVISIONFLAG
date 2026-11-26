@@ -126,6 +126,7 @@
             "settings": {
               "contextPath": "/XOHEAUBP",
               "variantManagement": "Page",
+              "initialLoad": "Enabled",
               "navigation": {
                 "XOHEAUBP": {
                   "detail": {
