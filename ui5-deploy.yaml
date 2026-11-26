@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: zfixoheaprovisionflag
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          destination: BTP_DEV_Dev080
+          url: https://my440881.s4hana.cloud.sap
+          authenticationType: reentranceTicket # SAML support for vscode
+        app:
+          name: ZFI_XOHEA_PRVF
+          description: XOHEA Provision Flag Update
+          package: ZFI_XOHEA
+          transport: HSQK900263
+        exclude:
+          - /test/
+          - /localService/
