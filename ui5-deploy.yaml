@@ -21,7 +21,7 @@ builder:
           name: ZFI_XOHEA_PRVF
           description: XOHEA Provision Flag Update
           package: ZFI_XOHEA
-          transport: HSQK900263
+          transport: HSQK900379
         exclude:
           - /test/
           - /localService/

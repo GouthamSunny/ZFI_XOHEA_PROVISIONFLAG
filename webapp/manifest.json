@@ -137,7 +137,8 @@
               "controlConfiguration": {
                 "@com.sap.vocabularies.UI.v1.LineItem": {
                   "tableSettings": {
-                    "type": "ResponsiveTable"
+                    "type": "ResponsiveTable",
+                    "enableExport": false
                   },
                   "actions": {
                     "DownloadTemplate": {
@@ -153,6 +154,17 @@
                     },
                     "DataFieldForAction::com.sap.gateway.srvd.zfi_sd_xohea_ubp.v0001.UploadBlockUnBlock::Collection::com.sap.gateway.srvd.zfi_sd_xohea_ubp.v0001.XOHEAUBPType":{
                       "visible" : false
+                    },
+                    "ExportData": {
+                      "press": ".extension.zfixoheaprovisionflag.ext.controller.ExportData.ExportData",
+                      "visible": true,
+                      "enabled": true,
+                      "requiresSelection": true,
+                      "text": "Export Data",
+                      "position": {
+                        "placement": "Before",
+                        "anchor": "DownloadTemplate"
+                      }
                     }
                   }
                 }
@@ -172,7 +184,18 @@
           }
         }
       }
+    },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {
+          "sap.fe.templates.ListReport.ListReportController": {
+            "controllerName": "zfixoheaprovisionflag.ext.controller.ExportData"
+          }
+        }
+      }
     }
+
+
   },
   "sap.fiori": {
     "registrationIds": [],
